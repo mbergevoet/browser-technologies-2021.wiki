@@ -24,6 +24,7 @@ Bij het laden van andere paden is eigenlijk het zelfde aan de hand. Er word veel
 <p align="center">
   <img src="https://i.imgur.com/oKJqHaN.png" />
 </p>
+
 ## HvA
 
 Op de website van de HvA is langzaam internet een veel minder groot probleem. Omdat de content van de website al veel bestaat uit tekst komen er al veel sneller dingen in beeld dan bij Albert Heijn. Dat heeft zeker een voorbeeld. Ook is de styling en opmaak van de HvA website niet erg belangrijk voor het begrijpen van de website omdat die vrij minimaal is. <br>
