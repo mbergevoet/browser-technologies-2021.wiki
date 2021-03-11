@@ -21,7 +21,11 @@ Onder het tabje _Network_ in de devtools van chrome is een dropdown menu te vind
 ## Albert Heijn
 Als ik het langzame internet aanzet op de website van Albert Heijn is het eerst erg lang een lege, witte pagina. Daarna verschijnt eerst de hoofd indeling van de website. Dingen als tekst en de plaatsing van elementen op de website. Daarna volgen de afbeeldingen die de website invulling geven. En tot slot volgen de details als het nummertje van het winkelmandje, tijdelijke widgets en een knop rechts onder waarmee je de website kunt beoordelen. <br> Het is heel goed dat er al eerst wat komt te staan zonder dat de site echt gevuld is. Toch is het jammer dat het scherm voor mij in elk geval te lang wit blijft. Daarom zou dat aangepast kunnen worden. <br>
 Bij het laden van andere paden is eigenlijk het zelfde aan de hand. Er word veel gebruik gemaakt van placeholders om te laten zien dat er nog content geladen zal worden. Dat is ook een heel goede manier om langzaam internet af te vangen en feedback te geven aan de gebruiker.
+<p align="center">
+  <img src="https://i.imgur.com/oKJqHaN.png" />
+</p>
 ## HvA
+
 Op de website van de HvA is langzaam internet een veel minder groot probleem. Omdat de content van de website al veel bestaat uit tekst komen er al veel sneller dingen in beeld dan bij Albert Heijn. Dat heeft zeker een voorbeeld. Ook is de styling en opmaak van de HvA website niet erg belangrijk voor het begrijpen van de website omdat die vrij minimaal is. <br>
 Eerst laad dus de tekst. Daarna de afbeeldingen en de bewegende Header en de effecten daar omheen.<br>
 <br>
