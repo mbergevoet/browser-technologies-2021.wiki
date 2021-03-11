@@ -3,6 +3,8 @@
 * [HvA](https://www.hva.nl/)
 * [Snackbar Grillroom Lotus](https://bestellen.de-lotus.nl/)
 
+# Waarom niet `localStorage` gebruiken problemen kan zijn
+
 # `localStorage` uitschakelen
 Eerst moest ik natuurlijk uitvinden hoe je `localStorage` uitschakelt. Daarbij heb ik een bron gebruikt. Maar die was al wat veroudert dus ben ik zelf op onderzoek gegaan in de chrome dev tools. Onder het tabje _Application_ vond ik de kopjes _Storage_. Door dar op te klikken kreeg ik een hoop checkboxes die ik aan of uit kan klikken. Ook is er een kopje met `localStorage`. Daar kun je het niet uitzetten maar wel bekijken of de website waarop je op dat moment op zit al bestanden in je `localStorage` heeft gezet. <br>
 <br>
