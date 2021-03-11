@@ -29,6 +29,8 @@ Als ik daarna inlog op MijnHva zijn er wel wat meer problemen. De styling laad w
 
 ## Snackbar
 
+Bij langzaam internet laad bij de snackbar ook eerst de content en styling. Omdat het ook hier weer veel tekst is die voornamelijk inlaadt. Daarna volgen de afbeeldingen, fonts, iconen en animaties. En ook hier wordt er geen gebruik gemaakt van placeholders. Dat zou toch wel een erg handig ding zijn voor de dingen die later pas inladen.
+
 # Potentiële oplossing voor langzaam internet
 Een goede oplossing is het vaker cachen van websites zodat er minder ingeladen hoeft te worden. Cachen zorgt er voor dat een instantie van een website tijdelijk wordt opgeslagen zodat hij de volgende keer niet weer helemaal hoeft worden opgevraagd aan de webserver. <br>
 <br>
