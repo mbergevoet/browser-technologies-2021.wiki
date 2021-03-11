@@ -16,11 +16,12 @@ Daar kies je voor de optie "Alle cookies blokeren". Hiermeer blokkeer je Cookies
 <img src="https://i.imgur.com/RU62jNA.png" />
 
 # Gevolgen uitschakeling
-Als eerste teste ik het op de website van Albert Heijn. Hier lijkt het uitschakelen van `localStorage` **geen** effect te hebben. De manier waarop het winkelmandje van de webwinkel werkt is waarschijnlijk met cookies want als ik deze verwijder gaan de items die ik al in mn winkelmandje had gedaan weg. En ik denk ook niet dat de manier waarop ze allen producten opvragen geen gebruik wordt gemaakt van `localStorage`. <br>
-<br>
+
+## Albert Heijn
+Als eerste teste ik het op de website van Albert Heijn. Hier lijkt het uitschakelen van `localStorage` **geen** effect te hebben. De manier waarop het winkelmandje van de webwinkel werkt is waarschijnlijk met cookies want als ik deze verwijder gaan de items die ik al in mn winkelmandje had gedaan weg. En ik denk ook niet dat de manier waarop ze allen producten opvragen geen gebruik wordt gemaakt van `localStorage`.
+## HvA
 Op de website van de HvA lijkt ook alles nog te werken als ik `localStorage` uitschakel. Het zelfde geldt voor de Snackbar website, daar kan ik ook van alles in het winkelmandje zetten en het werkt nog steeds. Waarschijnlijk ook omdat ze allebei gebruik maken van Cookies om je inlog status en winkelwagen in op te slaan. <br>
 <br>
-Ik denk dat er maar weinig websites zijn die `localStorage` gebruiken 
 
 # Potentiële oplossing als `localStorage` niet werkt
 Een heel simpel antwoord, Cookies. Het nadeel is wel dat je in Cookies veel minder data kan opslaan en dat ze na verloop van tijd ook verlopen. Bij `localStorage` is dat niet het geval. En als Cookies ook niet werken is het simpel weg niet mogelijk om data op te slaan in de browser.
