@@ -4,14 +4,16 @@
 * [Snackbar Grillroom Lotus](https://bestellen.de-lotus.nl/)
 
 # Waarom niet `localStorage` gebruiken problemen kan zijn
+localStorage (en ook Cookies) zorgen er voor dat de browser dingen kunnen onthouden. Dat is erg handig want dat betekent dat je browser je voorkeuren van een website kan onthouden of hoeveel dingen je in je winkelmandje hebt zitten. Dat scheelt jou als gebruiker een hoop gedoe en maakt websites soms ook minder zwaar omdat er allerlei dingen niet geladen hoeven te worden.
 
 # `localStorage` uitschakelen
-Eerst moest ik natuurlijk uitvinden hoe je `localStorage` uitschakelt. Daarbij heb ik een bron gebruikt. Maar die was al wat veroudert dus ben ik zelf op onderzoek gegaan in de chrome dev tools. Onder het tabje _Application_ vond ik de kopjes _Storage_. Door dar op te klikken kreeg ik een hoop checkboxes die ik aan of uit kan klikken. Ook is er een kopje met `localStorage`. Daar kun je het niet uitzetten maar wel bekijken of de website waarop je op dat moment op zit al bestanden in je `localStorage` heeft gezet. <br>
-<br>
-In de afbeelding hier onder kun je zien waar de optie zit om `localStorage` uit te zetten met in dit geval ah.nl als voorbeeld.
-<p align="center">
-  <img src="https://i.imgur.com/5k6FTu9.png" />
-</p>
+Eerst moest ik natuurlijk uitvinden hoe je `localStorage` uitschakelt. Als je in de instellingen van Chrome gaat naar het tabje _Privacy en beveiliging_ kom je terecht bij Cookies instellingen.
+
+<img src="https://i.imgur.com/l8E1zU9.png" />
+
+Daar kies je voor de optie "Alle cookies blokeren". Hiermeer blokkeer je Cookies en al je _Session Storage_ maar ook `localStorage`. 
+
+<img src="https://i.imgur.com/RU62jNA.png" />
 
 # Gevolgen uitschakeling
 Als eerste teste ik het op de website van Albert Heijn. Hier lijkt het uitschakelen van `localStorage` **geen** effect te hebben. De manier waarop het winkelmandje van de webwinkel werkt is waarschijnlijk met cookies want als ik deze verwijder gaan de items die ik al in mn winkelmandje had gedaan weg. En ik denk ook niet dat de manier waarop ze allen producten opvragen geen gebruik wordt gemaakt van `localStorage`. <br>
