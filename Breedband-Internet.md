@@ -25,7 +25,11 @@ Bij het laden van andere paden is eigenlijk het zelfde aan de hand. Er word veel
 Op de website van de HvA is langzaam internet een veel minder groot probleem. Omdat de content van de website al veel bestaat uit tekst komen er al veel sneller dingen in beeld dan bij Albert Heijn. Dat heeft zeker een voorbeeld. Ook is de styling en opmaak van de HvA website niet erg belangrijk voor het begrijpen van de website omdat die vrij minimaal is. <br>
 Eerst laad dus de tekst. Daarna de afbeeldingen en de bewegende Header en de effecten daar omheen.<br>
 <br>
-Als ik daarna inlog op MijnHva zijn er wel wat meer problemen. De styling laad wel in en er verschijnen eerst kopjes waar informatie over moet worden geladen. Maar omdat er hier geen gebruik wordt gemaakt van placeholders is het ook lastig inschatten voor gebruikers wat ze moeten verwachten. En als je snel iets wilt zoeken als je rooster of bepaalde infromatie kan het frustrerend zijn als het lang duurt om die dingen laden.
+Als ik daarna inlog op MijnHva zijn er wel wat meer problemen. De styling laad wel in en er verschijnen eerst kopjes waar informatie over moet worden geladen. Maar omdat er hier geen gebruik wordt gemaakt van placeholders is het ook lastig inschatten voor gebruikers wat ze moeten verwachten. En als je snel iets wilt zoeken als je rooster of bepaalde informatie kan het frustrerend zijn als het lang duurt om die dingen laden.
+
 ## Snackbar
 
 # Potentiële oplossing voor langzaam internet
+Een goede oplossing is het vaker cachen van websites zodat er minder ingeladen hoeft te worden. Cachen zorgt er voor dat een instantie van een website tijdelijk wordt opgeslagen zodat hij de volgende keer niet weer helemaal hoeft worden opgevraagd aan de webserver. <br>
+<br>
+De andere oplossing die ik eigenlijk al genoemd hebt hierboven. Dat is meer placeholders in zetten op websites die zo zwaar zijn dat bij slecht internet het laden wel een paar seconden kan duren. Dit is een hele sterke visuele vorm van feedback die een geeft wat er ongeveer zal worden ingeladen en het maakt de gebruiker ook duidelijk dat de website aan het laden is en niet vast gelopen is of niet werkt.
