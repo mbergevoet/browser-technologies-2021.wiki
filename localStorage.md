@@ -15,6 +15,8 @@ Daar kies je voor de optie "Alle cookies blokeren". Hiermeer blokkeer je Cookies
 
 <img src="https://i.imgur.com/RU62jNA.png" />
 
+Door `localStorage` op deze manier uit te schakelen is het wel lastig te testen welke dingen werken op alleen `localStorage` omdat ik ook meteen alle cookies uitschakel.
+
 # Gevolgen uitschakeling
 
 ## Albert Heijn
