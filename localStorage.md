@@ -20,7 +20,7 @@ Door `localStorage` op deze manier uit te schakelen is het wel lastig te testen 
 # Gevolgen uitschakeling
 
 ## Albert Heijn
-Als eerste teste ik het op de website van Albert Heijn. Hier lijkt het uitschakelen van `localStorage` **geen** effect te hebben. De manier waarop het winkelmandje van de webwinkel werkt is waarschijnlijk met cookies want als ik deze verwijder gaan de items die ik al in mn winkelmandje had gedaan weg. En ik denk ook niet dat de manier waarop ze allen producten opvragen geen gebruik wordt gemaakt van `localStorage`.
+Als eerste teste ik het op de website van Albert Heijn. Omdat Cookies ook uit staan krijg je gelijk een Cookies accepteren popup die je niet weg krijgt door hem te accepteren. Alleen door het te weigeren gaat hij weg
 ## HvA
 Op de website van de HvA lijkt ook alles nog te werken als ik `localStorage` uitschakel. Het zelfde geldt voor de Snackbar website, daar kan ik ook van alles in het winkelmandje zetten en het werkt nog steeds. Waarschijnlijk ook omdat ze allebei gebruik maken van Cookies om je inlog status en winkelwagen in op te slaan. <br>
 <br>
