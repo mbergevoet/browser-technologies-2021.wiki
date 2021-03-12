@@ -32,11 +32,13 @@ Op de website van de HvA lijkt ook alles nog te werken als ik `localStorage` uit
 
 ## Snackbar
 
-Voor de snackbar geldt het zelfde als Albert Heijn. Daar word je bestelling ook niet onthouden als je de pagina refreshed.
+Voor de snackbar geldt het zelfde als Albert Heijn. Je keuzes op de website worden niet onthouden als je de pagina refresht. Het gaat eigenlijk al aan he begin van het bestellingsproces fout. Je moet je adres selecteren om te laten bezorgen of de ophaal locatie selecteren. Maar omdat dat de pagina opnieuw laad en het menu te voorschijn zou moeten komen op basis van of je locatie is goed gekeurd kan je dus nooit een bestelling plaatsen. Dat breekt de website eigenlijk compleet. <br>
 
+![Bezorgen](https://i.imgur.com/ITbxqsY.png)
+![Afhalen](https://i.imgur.com/2vdqDnE.png)
 
 # Potentiële oplossing als `localStorage` niet werkt
-Een heel simpel antwoord, Cookies. Het nadeel is wel dat je in Cookies veel minder data kan opslaan en dat ze na verloop van tijd ook verlopen. Bij `localStorage` is dat niet het geval. En als Cookies ook niet werken is het simpel weg niet mogelijk om data op te slaan in de browser.
+Een heel simpel antwoord, Cookies. Het nadeel is wel dat je in Cookies veel minder data kan opslaan en dat ze na verloop van tijd ook verlopen. Bij `localStorage` is dat niet het geval. En als Cookies ook niet werken is het simpel weg niet mogelijk om data op te slaan in de browser. Dus een primitieve manier is dan om de pagina niet te refreshen om te voorkomen dat de browser dingen vergeet. 
 
 **Bronnen:**
 * [Bron 1](https://superuser.com/questions/298922/chrome-chromium-disable-html5-localstorage-and-databases-for-all-webpages-or)
