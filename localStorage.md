@@ -21,8 +21,9 @@ Door `localStorage` op deze manier uit te schakelen is het wel lastig te testen 
 
 ## Albert Heijn
 
-Als eerste teste ik het op de website van Albert Heijn. Omdat Cookies ook uit staan krijg je gelijk een Cookies accepteren popup die je niet weg krijgt door hem te accepteren. Alleen door het te weigeren gaat hij weg.
+Als eerste teste ik het op de website van Albert Heijn. Omdat Cookies ook uit staan krijg je gelijk een Cookies accepteren popup die je niet weg krijgt door hem te accepteren. Alleen door het te weigeren gaat hij weg. <br>
 ![AH Cookies](https://i.imgur.com/ss3Q8fg.png)
+<br>
 Als je daarna de popup weg krijgt en dingen in je winkelmandje doet en daarna de pagina refresht verdwijnen die dingen weer. De website blijft opzich wel gewoon werken maar je kan hem dus niet meer refreshen.
 
 ## HvA
