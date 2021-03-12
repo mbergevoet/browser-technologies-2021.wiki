@@ -20,10 +20,19 @@ Door `localStorage` op deze manier uit te schakelen is het wel lastig te testen 
 # Gevolgen uitschakeling
 
 ## Albert Heijn
-Als eerste teste ik het op de website van Albert Heijn. Omdat Cookies ook uit staan krijg je gelijk een Cookies accepteren popup die je niet weg krijgt door hem te accepteren. Alleen door het te weigeren gaat hij weg
+
+Als eerste teste ik het op de website van Albert Heijn. Omdat Cookies ook uit staan krijg je gelijk een Cookies accepteren popup die je niet weg krijgt door hem te accepteren. Alleen door het te weigeren gaat hij weg.
+![AH Cookies](https://i.imgur.com/ss3Q8fg.png)
+Als je daarna de popup weg krijgt en dingen in je winkelmandje doet en daarna de pagina refresht verdwijnen die dingen weer. De website blijft opzich wel gewoon werken maar je kan hem dus niet meer refreshen.
+
 ## HvA
-Op de website van de HvA lijkt ook alles nog te werken als ik `localStorage` uitschakel. Het zelfde geldt voor de Snackbar website, daar kan ik ook van alles in het winkelmandje zetten en het werkt nog steeds. Waarschijnlijk ook omdat ze allebei gebruik maken van Cookies om je inlog status en winkelwagen in op te slaan. <br>
-<br>
+
+Op de website van de HvA lijkt ook alles nog te werken als ik `localStorage` uitschakel. Maar ook hier weer zodra je wilt inloggen op MijnHvA kan het zijn dat de browser niet onthoudt dat je bent ingelogd. 
+
+## Snackbar
+
+Voor de snackbar geldt het zelfde als Albert Heijn. Daar word je bestelling ook niet onthouden als je de pagina refreshed.
+
 
 # Potentiële oplossing als `localStorage` niet werkt
 Een heel simpel antwoord, Cookies. Het nadeel is wel dat je in Cookies veel minder data kan opslaan en dat ze na verloop van tijd ook verlopen. Bij `localStorage` is dat niet het geval. En als Cookies ook niet werken is het simpel weg niet mogelijk om data op te slaan in de browser.
